@@ -14,4 +14,4 @@ Tämä on harjoitustyön etusivu
 
 * k1538/ilmariasenbrygg
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
