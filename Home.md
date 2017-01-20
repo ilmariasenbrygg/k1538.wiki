@@ -12,6 +12,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
+* k1538/ilmariasenbrygg
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn]()
