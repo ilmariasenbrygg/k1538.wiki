@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
