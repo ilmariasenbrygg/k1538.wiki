@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
-* [Yleinen käyttötapaus]()
+* [Yleinen käyttötapaus](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
