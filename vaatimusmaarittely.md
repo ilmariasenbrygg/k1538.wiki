@@ -60,22 +60,13 @@ Käyttäjä
 
 ## Persoona
 
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+  * Laura Laihanen
+  * Laura on 24-vuotias tyttö ja valmistumisen partaalla. Laura ei malta odottaa, että pääsee tutkailemaan omaa itsearviotaan. Laura aikoo olla mahdollisimman rehti itselleen työstään.
 
 
 ### Ryhmä/segmentti:
 
-Ylläpitäjä
-
-
-
-### Välineet ja vehkeet:
-
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
-
-
+Käyttäjä
 
 
 # Persoona 3
@@ -84,44 +75,29 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 ### Persoona
 
-Simo Selin
+*Timo Terävä
 
-(OKM, ELY-keskus, KS-Liitto,…)
-Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
-
-Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
-
-
-### Ryhmä/segmentti:
-
-Hackeri
-
-### Välineet ja vehkeet:
-
-Käytössä yleensä kannettava tietokone (PC)
-
-# Persoona 4
-
-![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
-
-### Persoona
-
-Matias Moilanen
-
-Matias on vuoden 2014 abiturientti Hän kirjoitti M:n paperit Lyseosta, minkä
-jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
-tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
-Arvo: uskalikko
-
-
+*Timo on 40-vuotias yrityksensä johtaja. Yritystään Timo on kasvattanut pikkuhiljaa ja ollut erittäin tyytyväinen harjoittelijoihinsa joita hän on saanut. Nyt Timo odottaa jo pääsyä arvioimaan edellisen harjoittelin OPN työn 5/5 suoritukseksi.
 
 ### Ryhmä/segmentti:
 
 Käyttäjä
 
-### Välineet ja vehkeet:
 
-Vehkeet kunnossa!
+# Persoona 4
+
+![]()
+
+### Persoona
+
+*Ossi Ongelma
+
+*Ossi on 27-vuotias poika joka ei koskaan valmistunut. Ossi on todella katkera niin opettajille kuin myös muille opiskelijoille. Ossi tahtoo että kukaan muukaan ei valmistu, koska hän ei valmistunut. Jos jokin oppilas on valmis maksamaan Ossille siitä, että tämä koittaa laittomuuksien kautta parantaa arvioiden tuloksia, on hän valmis siihen.
+
+### Ryhmä/segmentti:
+
+Hackeri
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
