@@ -13,7 +13,7 @@
 * [Palvelu MockUp](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#julkaisun-suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri]()
+* [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
