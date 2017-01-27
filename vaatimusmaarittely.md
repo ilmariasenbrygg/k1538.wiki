@@ -41,7 +41,7 @@ Ilmari Åsenbrygg
 
 # Persoona 1
 
-![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
+![]()
 
   * Masa Maisanen
   * Masa on 22-vuotias ICT-alan opiskelija.
@@ -56,7 +56,7 @@ Käyttäjä
 
 # Persoona 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![]()
 
 ## Persoona
 
