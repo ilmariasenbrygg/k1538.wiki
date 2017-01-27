@@ -23,15 +23,15 @@
 
 ### Palvelukuvaus
 
-
+Sähköinen opinnäytetyö arviointi työkalu.
 
 ### Vaatimusmäärittelytyön tilaaja
 
- 
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Ilmari Åsenbrygg
 
 ## Asiakastarina
 
