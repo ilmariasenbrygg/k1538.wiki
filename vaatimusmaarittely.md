@@ -23,7 +23,7 @@
 
 ### Palvelukuvaus
 
-Sähköinen opinnäytetyö arviointi työkalu.
+Sähköinen opinnäytetyöarviointityökalu.
 
 ### Vaatimusmäärittelytyön tilaaja
 
