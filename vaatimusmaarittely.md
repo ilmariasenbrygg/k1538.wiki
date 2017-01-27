@@ -45,7 +45,7 @@
 
 
 
-![Sidosryhmäkuva](https://i.imgur.com/eTsULzx.png)
+![Sidosryhmäkuva](https://i.imgur.com/aGjQN7E.png)
 
 ## Asiakaspolku (Customer Journey)
 
