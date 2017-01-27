@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
-* [Palvelu MockUp]()
+* [Palvelu MockUp](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
