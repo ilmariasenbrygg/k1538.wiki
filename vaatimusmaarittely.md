@@ -12,7 +12,7 @@
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Julkaisun suunnitelma]()
+* [Julkaisun suunnitelma](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
