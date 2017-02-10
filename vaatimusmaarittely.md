@@ -139,16 +139,16 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Voi kirjautua oppilas/opettaja tunnuksilla. | Käytettävyys | Ohjelmoija | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Voi kirjautua sähköposti tunnuksilla. | Käytettävyys | Ohjelmoija | 
+| REQ002 | Oppilas ei voi käyttää palvelua ilman tunnuksia. | Tietoturva | Ohjelmoija | 
+| REQ003 | Opettaja ei voi käyttää palvelua ilman tunnuksia. | Tietoturva | Ohjelmoija |
+| REQ004 | Opettaja voi seurata arvostelun etenemistä |  | Ohjelmoija | 
+| REQ005 | Opiskelija voi käydä seuraamassa tuloksia. | Käytettävyys | Ohjelmoija | 
+| REQ006 | Työn lisäyksen jälkeen kutsulinkit opettajille |  | Ohjelmoija | 
+| REQ007 | Työntilaajalle kertakäyttö tunnukset linkin yhteydessä. |  | Ohjelmoija | 
+| REQ008 | Työn lisäyksen jälkeen kutsulinkki työntilaajalle. |  | Ohjelmoija |  
+| REQ009 | Työn lisäyksen jälkeen kutsulinkki vertaiselle. |  | Ohjelmoija | 
+| REQ010 | Kun työ on arvioitu ja paketissa-> Linkki katoaa. |  | Ohjelmoija. |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -195,9 +195,9 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ005 | Päivitettävyys. | Käytettävyys | Ohjelmoija/ylläpitäjä | 
+| REQ001 | Käyttöalusta tuki. | Käytettävyys | Ohjelmoija | 
+| REQ003 | Ei liian raskas käyttö. | Käytettävyys | Ohjelmoija. | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
