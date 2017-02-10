@@ -1,6 +1,6 @@
 # Persoona 1
 
-![]()
+![Masa](https://cdn.pixabay.com/photo/2014/03/24/13/45/people-294263_960_720.png)
 
   * Masa Maisanen
   * Masa on 22-vuotias ICT-alan opiskelija.
@@ -15,7 +15,7 @@ Käyttäjä
 
 # Persoona 2
 
-![]()
+![Laura](https://cdn.pixabay.com/photo/2013/07/13/13/42/joker-161421_960_720.png)
 
 
 
@@ -45,7 +45,7 @@ Käyttäjä
 
 # Persoona 4
 
-![]()
+![Ossi](https://cdn.pixabay.com/photo/2013/07/12/19/24/anonymous-154716_960_720.png)
 
 
 
