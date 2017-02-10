@@ -139,11 +139,16 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Voi kirjautua oppilas/opettaja tunnuksilla. | Käytettävyys | Ohjelmoija | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
