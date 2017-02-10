@@ -37,7 +37,7 @@ Ilmari Åsenbrygg
 
 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät (Stakeholders) ja [Profiilikuvaukset](Profiilikuvaukset)
 
 
 
