@@ -69,3 +69,16 @@ Hackeri
 ### Ryhmä/segmentti:
 
 Ylläpitäjä
+
+# Persoona 1
+
+![Matti](https://cdn.pixabay.com/photo/2012/04/18/18/22/photographer-37488_960_720.png)
+
+  * Matti Miettiväinen
+  * Matti on 52-vuotias opettaja.
+  * Matin pitäisi taas käyttää opinnäytearviontityökalua. Matti ei ole tekniikasta niin kiinnostunut eikä ole koskaan oikein halunnut opetella sen käyttöä. Aina yhtä vaikeaa. Onneksi sivut on suunniteltu vanhemmille ja tyhmemmille hyvin.
+
+
+### Ryhmä/segmentti:
+
+Käyttäjä
