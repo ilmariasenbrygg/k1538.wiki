@@ -59,7 +59,7 @@ Hackeri
 
 # Persoona 5
 
-![]()
+![Ykä Ylläpitäjä](https://cdn.pixabay.com/photo/2013/07/12/16/32/knight-151088_960_720.png)
 
   * Ykä Yllättäjä
   * Ykä on 43-vuotias JAMK:in työntekijä.
