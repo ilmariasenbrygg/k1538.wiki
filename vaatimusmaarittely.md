@@ -112,19 +112,6 @@ Hackeri
 ![](https://i.imgur.com/PniWKnE.png)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -161,9 +148,8 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ003 | Ei liian raskas käyttö. | Suorituskyky | Ohjelmoija. | 
+| REQ00x | Vasteaika tarpeeksi pieni. | Suorituskyky | Ohjelmoija. | 
 
 ### Luotettavuus?
 
@@ -171,9 +157,9 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Sivustolla ei ole mainoksia. | Luotettavuus | Ylläpitäjä | 
+| REQ00x | Tietokanta varmuuskopioitu | Luotettavuus | Ylläpitäjä | 
+
 
 
 ### Tietoturva?
@@ -182,12 +168,9 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | Tunnistautuminen | Tietoturva | Ylläpitäjä. | 
+| REQ00x | Koodin ajan tasalla pitäminen. | Tietoturva | Ylläpitäjä. | 
+
 
 ### Käytettävyys
 
@@ -195,11 +178,11 @@ Hackeri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ005 | Päivitettävyys. | Käytettävyys | Ohjelmoija/ylläpitäjä | 
+| REQ002 | Päivitettävyys. | Käytettävyys | Ohjelmoija/ylläpitäjä | 
 | REQ001 | Käyttöalusta tuki. | Käytettävyys | Ohjelmoija | 
-| REQ003 | Ei liian raskas käyttö. | Käytettävyys | Ohjelmoija. | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ001 | Dynaaminen rakenne. | Käytettävyys | Ohjelmoija | 
+ 
+ 
 
 
 ## Palvelu MockUp-prototyyppi
