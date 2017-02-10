@@ -98,6 +98,19 @@ Käyttäjä
 
 Hackeri
 
+# Persoona 5
+
+![]()
+
+  * Ykä Yllättäjä
+  * Ykä on 43-vuotias JAMK:in työntekijä.
+  * Ykä huomaa että kohta on tulossa taas satoja opinnäytetöitä arviointi koneeseen ja hän valmistautuu siihen että sivusto kestää. 
+
+
+### Ryhmä/segmentti:
+
+Ylläpitäjä
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
