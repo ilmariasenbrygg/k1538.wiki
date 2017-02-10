@@ -58,7 +58,7 @@ Käyttäjä
 
 ![]()
 
-## Persoona
+
 
   * Laura Laihanen
   * Laura on 24-vuotias tyttö ja valmistumisen partaalla. Laura ei malta odottaa, että pääsee tutkailemaan omaa itsearviotaan. Laura aikoo olla mahdollisimman rehti itselleen työstään.
@@ -73,7 +73,7 @@ Käyttäjä
 
 ![]()
 
-### Persoona
+
 
 *Timo Terävä
 
@@ -88,7 +88,7 @@ Käyttäjä
 
 ![]()
 
-### Persoona
+
 
 *Ossi Ongelma
 
