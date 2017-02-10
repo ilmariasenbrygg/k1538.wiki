@@ -56,7 +56,7 @@ Ilmari Åsenbrygg
 
 
 
-## Yleiset käyttötapaukset (käyttötapaukset)
+## [Yleiset käyttötapaukset](käyttötapaukset)
 
 
 
