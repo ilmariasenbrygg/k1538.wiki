@@ -1,1 +1,71 @@
-asd
+# Persoona 1
+
+![]()
+
+  * Masa Maisanen
+  * Masa on 22-vuotias ICT-alan opiskelija.
+  * Masalla alkaa olla opinnäytetyö paketissa ja hänellä olisi itsearvointi edessä. Masaa ei kiinnosta arvoida itseään, koska hän on paras. Masa maksaa 5 euroa pikkuveljelleen joka näppäilee arviointilomakkeen läpi.
+
+
+### Ryhmä/segmentti:
+
+Käyttäjä
+
+
+
+# Persoona 2
+
+![]()
+
+
+
+  * Laura Laihanen
+  * Laura on 24-vuotias tyttö ja valmistumisen partaalla. Laura ei malta odottaa, että pääsee tutkailemaan omaa itsearviotaan. Laura aikoo olla mahdollisimman rehti itselleen työstään.
+
+
+### Ryhmä/segmentti:
+
+Käyttäjä
+
+
+# Persoona 3
+
+![]()
+
+
+
+*Timo Terävä
+
+*Timo on 40-vuotias yrityksensä johtaja. Yritystään Timo on kasvattanut pikkuhiljaa ja ollut erittäin tyytyväinen harjoittelijoihinsa joita hän on saanut. Nyt Timo odottaa jo pääsyä arvioimaan edellisen harjoittelin OPN työn 5/5 suoritukseksi.
+
+### Ryhmä/segmentti:
+
+Käyttäjä
+
+
+# Persoona 4
+
+![]()
+
+
+
+*Ossi Ongelma
+
+*Ossi on 27-vuotias poika joka ei koskaan valmistunut. Ossi on todella katkera niin opettajille kuin myös muille opiskelijoille. Ossi tahtoo että kukaan muukaan ei valmistu, koska hän ei valmistunut. Jos jokin oppilas on valmis maksamaan Ossille siitä, että tämä koittaa laittomuuksien kautta parantaa arvioiden tuloksia, on hän valmis siihen.
+
+### Ryhmä/segmentti:
+
+Hackeri
+
+# Persoona 5
+
+![]()
+
+  * Ykä Yllättäjä
+  * Ykä on 43-vuotias JAMK:in työntekijä.
+  * Ykä huomaa että kohta on tulossa taas satoja opinnäytetöitä arviointi koneeseen ja hän valmistautuu siihen että sivusto kestää. 
+
+
+### Ryhmä/segmentti:
+
+Ylläpitäjä
