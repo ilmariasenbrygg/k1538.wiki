@@ -30,7 +30,7 @@ Käyttäjä
 
 # Persoona 3
 
-![]()
+![Timo](https://cdn.pixabay.com/photo/2015/12/08/12/49/man-1082889_960_720.jpg)
 
 
 
