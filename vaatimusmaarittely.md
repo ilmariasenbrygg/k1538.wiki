@@ -132,7 +132,7 @@ Ilmari Åsenbrygg
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![Linkki MOCKUP kuviin](https://www.fluidui.com/editor/live/preview/p_zgSZt8imTvDW8twHzTU1AS5Ton6vkPIr.1487928148876)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
