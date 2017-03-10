@@ -62,6 +62,18 @@ Käyttäjiä luodaan n. 5 päivässä.
 
 ### Muuta
 
+## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+
+Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
+Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+
+## Kuva
+
+![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+
+
+
+
 ###Laatija	Kirjataan laatijan nimi.
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
@@ -113,3 +125,11 @@ v3
 Esim. Muutoksia tehdään n.100/päivässä
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+
+
+
+# Lähde
+
+Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
+
+Kiitokset alkuperäisen tekijöille!
