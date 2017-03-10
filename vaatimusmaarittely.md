@@ -56,7 +56,11 @@ Ilmari Åsenbrygg
 
 
 ## [Touchpoint kuva](Touchpoint)
-## [Yleiset käyttötapaukset](käyttötapaukset)
+## Yleiset käyttötapaukset(General use cases)
+| Käyttötapaus | Linkki | Muuta |
+|:-:|:-:|:-:|
+| Käyttötapaus: Tunnuksen luominen | [Käyttötapaus 1](Käyttötapaus 1) | - |
+| Käyttötapaus: Salasana unohtunut | [Käyttötapaus 2](Käyttötapaus 2) | - |
 
 
 
