@@ -55,7 +55,7 @@ Ilmari Åsenbrygg
 ![](https://i.imgur.com/PniWKnE.png)
 
 
-## [Touchpoint kuva](touchpoint)
+## [Touchpoint kuva](Touchpoint)
 ## [Yleiset käyttötapaukset](käyttötapaukset)
 
 
