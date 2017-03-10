@@ -1,45 +1,31 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 2
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Ylläpitäjä
+* Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
-
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+Palvelusta voisi palautteen annon jälkeen saada hese kuponkeja. Tällöin se innostaisi ihmisiä antamaan palautetta enemmän.
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+* _Käyttäjänä haluaisin saada jotain palvelun käytöstä. Ruokaa rakastaa kaikki niin hesekuponki maistuisi ja saisin mahani täyteen hyvää sapuskaa._
+* _Ylläpitäjänä voisin syventää yhteistyötä eri yritysten kanssa. Tässä esimerkkinä hese._
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä antaa palautteen jonka jälkeen hän syöttää hese sovelluksensa käyttäjätiedot ja saa kupongit sinne.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Hesekupongin lähetys pitäisi tapahtua ennen lounastaukoa.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Hesekuponkien on oltava prioriteettien mukaisia eikä feikkejä.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
