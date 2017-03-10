@@ -54,10 +54,9 @@ Käyttäjiä luodaan n. 5 päivässä.
 
 ### Muuta
 
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## Käyttötapauksen nimi: Unohtunut salasana.
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttäjä yrittää kirjautua järjestelmään, mutta järjestelmä valittaa väärästä salasanasta. Käyttäjä joutuu palauttamaan salasanansa sähköpostin avulla.
 
 ## Kuva
 
@@ -66,7 +65,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Ilmari Åsenbrygg
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
