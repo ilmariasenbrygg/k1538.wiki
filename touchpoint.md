@@ -1,1 +1,1 @@
-asd
+![Touchpoint](http://i.imgur.com/IFGUP2G.jpg)
