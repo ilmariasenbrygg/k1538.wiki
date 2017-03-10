@@ -70,7 +70,7 @@ Hackeri
 
 Ylläpitäjä
 
-# Persoona 1
+# Persoona 6
 
 ![Matti](https://cdn.pixabay.com/photo/2012/04/18/18/22/photographer-37488_960_720.png)
 
