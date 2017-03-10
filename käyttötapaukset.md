@@ -1,13 +1,5 @@
 ## Yleiset käyttötapaukset (General Use Cases)
-
-# Tapaus 1
-
-  * Matti kohtaa ongelman sivustoa käyttäessään. Sivu ei tallenna valintoja. Matti ottaa yhteyttä ylläpitoon vian korjaamiseksi. Ylläpito ottaa asian korjattavakseen. Matti pääsee illalla täyttämään lomakkeen ilman ongelmia.
-
-
-# Tapaus 2
-
-  * Kello lyö jo lähemmäksi kaksitoista. Kaisa päättää koittaa onneaan arviointityökalussa. Kaisa luo tunnukset ja arvio työnsä pienessä viini hiprakassa. 
+ 
 
 ## Käyttötapauksen nimi: Käyttäjätietojen tekeminen
 
@@ -15,7 +7,7 @@ Käyttäjä tekee itselleen käyttäjätunnukset, joiden avulla hän voi sitten 
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](http://i.imgur.com/wJxtYZu.png)
 
 
 
