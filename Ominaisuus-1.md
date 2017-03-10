@@ -1,19 +1,19 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 1
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Ylläpitäjä
+* Hyväksytty
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Salasanan vaihto/palautus. Salasanaa voidaan vaihtaa käyttäjätilille. Jos salasana unohtuu taikka kun on kirjautuneena sisään(asetusten kautta).
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Käyttötapaus 2](Käyttötapaus 2)
+
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
