@@ -25,8 +25,8 @@ Käyttäjä tekee itselleen käyttäjätunnukset, joiden avulla hän voi sitten 
 
 ### Esitiedot/ehdot	
 
-  *Järjestelmä tunnistaa, että uusi käyttäjä on alkanut luomaan tunnuksia. Järjestelmä valmistautuu tietojen tallennukseen tietokantaan.
-  *Käyttäjä on avannut sivuston ja alkanut syöttämään tietojaan järjestelmään. Käyttäjä luo tunnukset joilla hän pääsee myöhemminkin kirjautumaan sisään, koska ne tallentuu tietokantaan.
+  * Järjestelmä tunnistaa, että uusi käyttäjä on alkanut luomaan tunnuksia. Järjestelmä valmistautuu tietojen tallennukseen tietokantaan.
+  * Käyttäjä on avannut sivuston ja alkanut syöttämään tietojaan järjestelmään. Käyttäjä luo tunnukset joilla hän pääsee myöhemminkin kirjautumaan sisään, koska ne tallentuu tietokantaan.
 
 ### Käyttötapauksen kuvaus
 
