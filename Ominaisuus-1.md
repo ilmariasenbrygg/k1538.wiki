@@ -18,9 +18,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjä unohtaa salasanansa ja joutuu käyttämään "Onko salasana unohtunut?" linkkiä. Vahvistus viestin avulla vaihtaa sen sähköpostin kautta._
+* _Käyttäjälle tulee tunne että salasana on liian heikko. Hän menee asetuksiin vaihtamaan salasanansa. Hän kirjoittaa vanhan salasanansa jonka jälkeen järjestelmä pyytää uutta salasanaa._
+
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
