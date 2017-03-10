@@ -55,7 +55,7 @@ Ilmari Åsenbrygg
 ![](https://i.imgur.com/PniWKnE.png)
 
 
-
+## [Yleiset käyttötapaukset](käyttötapaukset)
 ## [Yleiset käyttötapaukset](käyttötapaukset)
 
 
