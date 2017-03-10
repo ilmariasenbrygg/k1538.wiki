@@ -29,17 +29,15 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjän pitää päästä salasanan vaihtoon joko sähköpostista löytyvän linkin avulla("Onko salasana unohtunut?") taikka asetuksista.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Salansanan vaihdon jälkeen sen pitää olla heti käytettävissä, eikä vasta viikon päästä. Tietokanta muutoksen pitää olla välitön.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Salasanan vaihdon on tapahduttava, joko vahvistusviestillä sähköpostiin taikka vanhan salasanan avulla.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
