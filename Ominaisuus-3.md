@@ -55,4 +55,4 @@ Käyttäjän täytyy vahvistaa tilinsä sähköpostissa, jotta voi jatkaa tilin 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | - |
