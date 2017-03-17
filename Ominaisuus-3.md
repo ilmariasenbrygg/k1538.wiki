@@ -21,7 +21,7 @@ Käyttäjän täytyy vahvistaa tilinsä sähköpostissa, jotta voi jatkaa tilin 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](blob:http://imgur.com/8eff7c9d-3bb7-4e1e-8759-2c7f97dc67f9)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
