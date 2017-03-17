@@ -32,7 +32,7 @@ Palvelusta voisi palautteen annon jälkeen saada hesekuponkeja. Tällöin se inn
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Testitapaus-1)  | Use Case 1  |  |
+| [Testitapaus 3](Testitapaus-3)  | Use Case 1  |  |
 
 
 
