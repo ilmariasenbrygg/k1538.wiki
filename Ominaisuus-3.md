@@ -1,25 +1,22 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 3
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Ylläpitäjä
+* Status: Hyväksytty
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Käyttäjän täytyy vahvistaa tilinsä sähköpostissa, jotta voi jatkaa tilin käyttöä.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+-
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Ylläpitäjänä haluan, että käyttäjä joutuu vahvistamaan sähköpostinsa kautta tilinsä. Tämä tuo varmennuksen käyttäjätilille. Tuo myös tietoturvaa._
+* _Käyttäjänä haluan jonkin todisteen siitä, että tilini on luotu. Tämä toimii hyvin siinäkin._
 #3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
