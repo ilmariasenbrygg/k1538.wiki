@@ -148,7 +148,7 @@ Ilmari Åsenbrygg
 | [Ominaisuus 1](Ominaisuus 1) | | |
 | [Ominaisuus 2](Ominaisuus 2) | | |
 | [Ominaisuus 3](Ominaisuus 3) | | |
-
+[Ominaisuus 1](Ominaisuus 1)
 
 
 
