@@ -26,17 +26,17 @@ Käyttäjän täytyy vahvistaa tilinsä sähköpostissa, jotta voi jatkaa tilin 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjälle ilmoitetaan käyttäjätilin luomisen jälkeen, että sähköposti täytyy vahvistaa.
+* Ilmoitus sivulta pääsee takaisin etusivulle, mutta käyttäjätiliä ei pääse käyttämään ilman vahvistusta.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Vahvistusviestin pitää lähteä välittömästi palvelimelta sähköpostiin.
+* Palvelimen pitää saada vahvistus välittömästi linkin avaamisen jälkeen. Käyttäjätili "aukeaa"
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+-
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
