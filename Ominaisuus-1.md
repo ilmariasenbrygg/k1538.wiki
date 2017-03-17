@@ -44,7 +44,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| Testitapaus 1 | [Käyttötapaus 2](Käyttötapaus-2) |  |
+| Testitapaus 1 |  |  |
 
 
 
