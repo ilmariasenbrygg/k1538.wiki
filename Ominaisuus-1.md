@@ -12,7 +12,7 @@ Salasanan vaihto/palautus. Salasanaa voidaan vaihtaa käyttäjätilille. Jos sal
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Käyttötapaus 2](Käyttötapaus 2)
+* [Käyttötapaus 2](Käyttötapaus-2)
 
 
 
@@ -44,7 +44,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Käyttötapaus 2)  | Käyttötapaus 2 |  |
+| [Testitapaus 1](Käyttötapaus-2)  | Käyttötapaus 2 |  |
 
 
 
