@@ -34,9 +34,9 @@ Käyttäjä
 
 
 
-*Timo Terävä
+* Timo Terävä
 
-*Timo on 40-vuotias yrityksensä johtaja. Yritystään Timo on kasvattanut pikkuhiljaa ja ollut erittäin tyytyväinen harjoittelijoihinsa joita hän on saanut. Nyt Timo odottaa jo pääsyä arvioimaan edellisen harjoittelin OPN työn 5/5 suoritukseksi.
+* Timo on 40-vuotias yrityksensä johtaja. Yritystään Timo on kasvattanut pikkuhiljaa ja ollut erittäin tyytyväinen harjoittelijoihinsa joita hän on saanut. Nyt Timo odottaa jo pääsyä arvioimaan edellisen harjoittelin OPN työn 5/5 suoritukseksi.
 
 ### Ryhmä/segmentti:
 
@@ -49,9 +49,9 @@ Käyttäjä
 
 
 
-*Ossi Ongelma
+* Ossi Ongelma
 
-*Ossi on 27-vuotias poika joka ei koskaan valmistunut. Ossi on todella katkera niin opettajille kuin myös muille opiskelijoille. Ossi tahtoo että kukaan muukaan ei valmistu, koska hän ei valmistunut. Jos jokin oppilas on valmis maksamaan Ossille siitä, että tämä koittaa laittomuuksien kautta parantaa arvioiden tuloksia, on hän valmis siihen.
+* Ossi on 27-vuotias poika joka ei koskaan valmistunut. Ossi on todella katkera niin opettajille kuin myös muille opiskelijoille. Ossi tahtoo että kukaan muukaan ei valmistu, koska hän ei valmistunut. Jos jokin oppilas on valmis maksamaan Ossille siitä, että tämä koittaa laittomuuksien kautta parantaa arvioiden tuloksia, on hän valmis siihen.
 
 ### Ryhmä/segmentti:
 
