@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Palvelusta voisi palautteen annon jälkeen saada hese kuponkeja. Tällöin se innostaisi ihmisiä antamaan palautetta enemmän.
+Palvelusta voisi palautteen annon jälkeen saada hesekuponkeja. Tällöin se innostaisi ihmisiä antamaan palautetta enemmän.
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
