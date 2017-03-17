@@ -21,7 +21,7 @@ Käyttäjän täytyy vahvistaa tilinsä sähköpostissa, jotta voi jatkaa tilin 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](http://imgur.com/8eff7c9d-3bb7-4e1e-8759-2c7f97dc67f9)
+![](http://i.imgur.com/mw8wL5b.jpg)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
