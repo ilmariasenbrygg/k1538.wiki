@@ -44,4 +44,4 @@ Palvelusta voisi palautteen annon jälkeen saada hese kuponkeja. Tällöin se in
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hylätty | - |
