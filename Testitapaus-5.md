@@ -1,49 +1,46 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Ilmari Å
+  * Testitapauksen hyväksyjä: Pablo Esko
+  * Luontipvm : 24.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 24.03.2017 - Ilmari Å- testi luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Pyritään testaamaan, että käyttäjä voi vaihtaa salasanan niin monta kertaa kuin haluaa.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+Testi on suunniteltu [Ominaisuus 1](Ominaisuus-1) pohjalta.
 
-* vaatimus,ominaisuus,
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Valmiina täytyy olla käyttäjätili, joka on varmennettu sähköpostissa.
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Aloitetaan salasanan vaihto
+ 2. Salasana vaihdettu
+ 3. Toistetaan 10x
+ 4. Huomataan että järjestelmä ei valita.
+ 5. Lopetetaan testi.
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Ei huomioitavaa.
 
 ### Testin lopputilanne (End-State)
 
+Salasanan sai vaihdettua toistakymmentä kertaa.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Salasanan vaihdossa ei kohdattu ongelmia missään vaiheessa.
+* FAIL: Järjestelmä ei hyväksy salasanan vaihtoa.
