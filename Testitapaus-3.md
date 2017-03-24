@@ -42,4 +42,5 @@ Askel ja odotettu tulos
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* FAIL
+* PASS= Jos huomataan jotain hyötyä hesekupongeista.
+* FAIL=Jos palautteita annetaan nopeasti vain hesekuponkien toivossa.
