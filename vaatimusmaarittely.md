@@ -33,7 +33,7 @@ Ilmari Åsenbrygg
 
 ## Asiakastarina
 
-# [Touchpoint kuva](Touchpoint) (sisältää myös asiakastarinan.)
+### [Touchpoint kuva](Touchpoint) (sisältää myös asiakastarinan.)
 
 ## Sidosryhmät (Stakeholders) ja [Profiilikuvaukset](Profiilikuvaukset)
 
