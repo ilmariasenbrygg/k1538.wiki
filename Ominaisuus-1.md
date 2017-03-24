@@ -44,8 +44,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Testitapaus-1) | [Käyttötapaus 2](Käyttötapaus-2) |  |
-| [Testitapaus 2](Testitapaus-2) | [Käyttötapaus 2](Käyttötapaus-2) |  |
+| [Testitapaus 1](Testitapaus-1) | [Käyttötapaus 2](Käyttötapaus-2) | Ilmari Å |
+| [Testitapaus 2](Testitapaus-2) | [Käyttötapaus 2](Käyttötapaus-2) | Ilmari Å |
 
 
 ###  Aikataulu
