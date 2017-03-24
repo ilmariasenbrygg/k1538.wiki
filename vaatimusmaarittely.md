@@ -15,7 +15,7 @@
 * [Julkaisun suunnitelma](https://github.com/ilmariasenbrygg/k1538/wiki/vaatimusmaarittely#julkaisun-suunnitelma)
 * [Lähteet]()
 
-# Johdatus
+## Johdatus
 
 
 
@@ -31,7 +31,7 @@ Karo Saharinen
 
 Ilmari Åsenbrygg
 
-## Asiakastarina
+# Asiakastarina
 
 
 
