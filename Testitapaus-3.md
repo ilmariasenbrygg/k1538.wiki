@@ -27,10 +27,10 @@ Minkä pohjalta testi on suunniteltu?
 
 Askel ja odotettu tulos
 
- 1.Aloitetaan testaaminen 150 henkilöllä
- 2.Testaajat aloittavat palautteen antamisen.
- 3.Ainakun testaaja on valmis, tutkitaan onko testaaja tehnyt testin läpällä ja nopeasti vain saadakseen hesekupongin.
- 4.Hesekupongit ja testaajat on loppu. Testi lopetetaan.
+ 1. Aloitetaan testaaminen 150 henkilöllä
+ 2. Testaajat aloittavat palautteen antamisen.
+ 3. Ainakun testaaja on valmis, tutkitaan onko testaaja tehnyt testin läpällä ja nopeasti vain saadakseen hesekupongin.
+ 4. Hesekupongit ja testaajat on loppu. Testi lopetetaan.
  
 ### Huomioitava testin aikana
 
