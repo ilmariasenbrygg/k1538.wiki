@@ -31,9 +31,9 @@ Karo Saharinen
 
 Ilmari Åsenbrygg
 
-# Asiakastarina
+## Asiakastarina
 
-
+# [Touchpoint kuva](Touchpoint) (sisältää myös asiakastarinan.)
 
 ## Sidosryhmät (Stakeholders) ja [Profiilikuvaukset](Profiilikuvaukset)
 
@@ -53,7 +53,7 @@ Ilmari Åsenbrygg
 ![](https://i.imgur.com/PniWKnE.png)
 
 
-## [Touchpoint kuva](Touchpoint)
+
 ## Yleiset käyttötapaukset(General use cases)
 
 | Käyttötapaus | Linkki | Muuta |
