@@ -153,7 +153,7 @@ Ilmari Åsenbrygg
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | 24.03.2017 [Ominaisuus 1](Ominaisuus-1) | Salasanan vaihto | Ilmari Å |
 | 24.03.2017 [Ominaisuus 2](Ominaisuus-2) | Hesekupongit | Ilmari Å |
 | 24.03.2017 [Ominaisuus 3](Ominaisuus-3) | Tilin vahvistus | Ilmari Å |
