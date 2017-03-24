@@ -14,7 +14,7 @@ Pyritään tarkastamaan voiko käyttäjä jatkaa tilin käyttöä ennen sähköp
 
 ### Lähde testille
 
-Testi on suunniteltu (Ominaisuus 3) [Ominaisuus-3] pohjalta.
+Testi on suunniteltu [Ominaisuus 3](Ominaisuus-3) pohjalta.
 
 
 ### Alkutilanne (Pre-state): 
