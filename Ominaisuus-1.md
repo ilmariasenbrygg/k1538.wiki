@@ -46,7 +46,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |:-: | :-:|:-:|
 | [Testitapaus 1](Testitapaus-1) | [Käyttötapaus 2](Käyttötapaus-2) | Ilmari Å |
 | [Testitapaus 2](Testitapaus-2) | [Käyttötapaus 2](Käyttötapaus-2) | Ilmari Å |
-
+| [Testitapaus 5](Testitapaus-5) | [Käyttötapaus 2](Käyttötapaus-2) | Ilmari Å |
 
 ###  Aikataulu
 
