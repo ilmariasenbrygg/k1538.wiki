@@ -122,7 +122,7 @@ Ilmari Åsenbrygg
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ002 | Päivitettävyys. | Käytettävyys | Ohjelmoija/ylläpitäjä | 
 | REQ001 | Käyttöalusta tuki. | Käytettävyys | Ohjelmoija | 
 | REQ001 | Dynaaminen rakenne. | Käytettävyys | Ohjelmoija | 
