@@ -1,49 +1,47 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Ilmari Å
+  * Testitapauksen hyväksyjä: Esko Aho
+  * Luontipvm : 24.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 24.03.2017- Ilmari Å- testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Pyritään tarkastamaan voiko käyttäjä jatkaa tilin käyttöä ennen sähköpostin vahvistusta.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+Testi on suunniteltu (Ominaisuus 3)[Ominaisuus-3] pohjalta.
 
-* vaatimus,ominaisuus,
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Ennen testin suorittamista täytyy olla käyttäjätili luotuna mutta ei varmistettuna.
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Käyttäjätili on luotu.
+ 2. Yritetään kirjautua järjestelmään kyseisellä käyttäjätilillä.
+ 3. Järjestelmä valittaa ettei käyttäjätiliä ole vahvistettu.
+ 4. Käydään vahvistamassa tili sähköpostissa.
+ 5. Yritetään kirjautua uudestaan.
+ 6. Järjestelmä päästää sisään.
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Täytyy huomioida ettei käyttäjätiliä ole varmistettu jo.
 
 ### Testin lopputilanne (End-State)
 
+Käyttäjätiliä päästään käyttämään vasta varmistuksen jälkeen.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Käyttäjätiliä ei päästy käyttämään ennen varmistusta
+* FAIL: Käyttäjä pääsee kirjautumaan ennen varmistusta.
