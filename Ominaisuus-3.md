@@ -43,8 +43,8 @@ Käyttäjän täytyy vahvistaa tilinsä sähköpostissa, jotta voi jatkaa tilin 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 4](Testitapaus-4)  | Käyttötapaus 1 |  |
-| [Testitapaus 5](Testitapaus-5)  | Käyttötapaus 1 |  |
+| [Testitapaus 4](Testitapaus-4)  | Käyttötapaus 1 | Ilmari Å |
+| [Testitapaus 5](Testitapaus-5)  | Käyttötapaus 1 | Ilmari Å |
 
 
 
